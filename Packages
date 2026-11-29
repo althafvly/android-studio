@@ -1,22 +1,22 @@
 Package: android-studio
 Source: android-studio-2026.2
-Version: 2026.2.2.10~trixie+0
+Version: 2026.2.2.11~trixie+0
 Architecture: amd64
 Maintainer: Maarten Fonville <maarten.fonville@gmail.com>
 Installed-Size: 8
 Depends: android-studio-2026.2
-Filename: ./android-studio_2026.2.2.10~trixie+0_amd64.deb
+Filename: ./android-studio_2026.2.2.11~trixie+0_amd64.deb
 Size: 1420
-MD5sum: 078182a5196f77b8e923ff63001612f6
-SHA1: 6d7b75c5cb359fb5a1d4ce76d0197ac0885c15de
-SHA256: 986f2c61f8c998671080faeeccd51ad44a01f4cc29b432778af35507b0c34c10
+MD5sum: 9553cc930784c01a354e8faa4dc4376b
+SHA1: 0cbd40a89e5f000be3cb38e3b4bf35217461dd1a
+SHA256: 8c7549c97b9e795c8229f1bdf3286da6f0c04907c067a029bcfc93ac63a7d628
 Section: devel
 Priority: optional
 Homepage: https://developer.android.com/tools/studio/index.html
 Description: Depends on the latest stable Android Studio
 
 Package: android-studio-2026.2
-Version: 2026.2.2.10~trixie+0
+Version: 2026.2.2.11~trixie+0
 Architecture: amd64
 Maintainer: Maarten Fonville <maarten.fonville@gmail.com>
 Installed-Size: 28
@@ -24,11 +24,11 @@ Pre-Depends: wget, coreutils
 Depends: unzip
 Suggests: libc6-i386, lib32z1
 Conflicts: android-studio-2020.3, android-studio-2021.1, android-studio-2021.2, android-studio-2021.3, android-studio-2022.1, android-studio-2022.2, android-studio-2022.3, android-studio-2023.1, android-studio-2023.2, android-studio-2023.3, android-studio-2024.1, android-studio-2024.2, android-studio-2024.3, android-studio-2025.1, android-studio-2025.2, android-studio-2025.3, android-studio-2026.1, android-studio-2026.3, android-studio-beta, android-studio-canary, android-studio-dev, android-studio-preview
-Filename: ./android-studio-2026.2_2026.2.2.10~trixie+0_amd64.deb
-Size: 5648
-MD5sum: 99701dba09d06cb0e112e8fecfd7b33d
-SHA1: 71c1f471f7f5e9b1b02f4f44caf7e36870f8d723
-SHA256: dd54048ca71913ba00554597d4a6894b48129b3bd42c4b58a057d4b70bd1f6f8
+Filename: ./android-studio-2026.2_2026.2.2.11~trixie+0_amd64.deb
+Size: 5652
+MD5sum: 09b22d64d1804a32076e2cf8d13e9462
+SHA1: fc9c30172e1978b0beb80357a3628b1086cd226c
+SHA256: 037d6e4abb62a626e1d3971f543d822116b5f238ca15054349925a2556f95a99
 Section: devel
 Priority: optional
 Homepage: https://developer.android.com/tools/studio/index.html
