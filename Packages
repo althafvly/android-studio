@@ -6,10 +6,10 @@ Maintainer: Maarten Fonville <maarten.fonville@gmail.com>
 Installed-Size: 8
 Depends: android-studio-2026.2
 Filename: ./android-studio_2026.2.2.11~trixie+0_amd64.deb
-Size: 1420
-MD5sum: 9553cc930784c01a354e8faa4dc4376b
-SHA1: 0cbd40a89e5f000be3cb38e3b4bf35217461dd1a
-SHA256: 8c7549c97b9e795c8229f1bdf3286da6f0c04907c067a029bcfc93ac63a7d628
+Size: 1424
+MD5sum: b1db54218779e7470313b4a028302682
+SHA1: e89222a7bf777227eee9f41dfbb7a0ffef53c268
+SHA256: e38eb49ff3303f1bbe11643731ca2c8c8f15ef5015033bef097e9870f22eaead
 Section: devel
 Priority: optional
 Homepage: https://developer.android.com/tools/studio/index.html
@@ -26,9 +26,9 @@ Suggests: libc6-i386, lib32z1
 Conflicts: android-studio-2020.3, android-studio-2021.1, android-studio-2021.2, android-studio-2021.3, android-studio-2022.1, android-studio-2022.2, android-studio-2022.3, android-studio-2023.1, android-studio-2023.2, android-studio-2023.3, android-studio-2024.1, android-studio-2024.2, android-studio-2024.3, android-studio-2025.1, android-studio-2025.2, android-studio-2025.3, android-studio-2026.1, android-studio-2026.3, android-studio-beta, android-studio-canary, android-studio-dev, android-studio-preview
 Filename: ./android-studio-2026.2_2026.2.2.11~trixie+0_amd64.deb
 Size: 5652
-MD5sum: 09b22d64d1804a32076e2cf8d13e9462
-SHA1: fc9c30172e1978b0beb80357a3628b1086cd226c
-SHA256: 037d6e4abb62a626e1d3971f543d822116b5f238ca15054349925a2556f95a99
+MD5sum: d9ffed10c5d0a64d9f59246ab4f281a1
+SHA1: 634921920578f12c3bde9ffbc599ad037e250ae6
+SHA256: f5c46ca1f63d9d8049ad76b2e29fe155fb466486d170b47ab70fba786c1e1a6a
 Section: devel
 Priority: optional
 Homepage: https://developer.android.com/tools/studio/index.html
